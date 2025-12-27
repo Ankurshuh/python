@@ -6,7 +6,7 @@ API_URL = "http://127.0.0.1:8000/flashcards/"
 st.set_page_config(page_title="Flashcards App", layout="centered")
 
 st.title("📚 Flashcards App")
-st.jhdr("Learn and Revise with Flashcards!")
+
 
 menu = st.sidebar.radio("Menu", ["Add Flashcard", "View Flashcards", "Quiz Mode"])
 
