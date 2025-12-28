@@ -55,6 +55,4 @@ def update_flashcard(card_id: str, flashcard: Flashcard):
     if result.matched_count:
         return {"msg": "Updated successfully"}
     raise HTTPException(status_code=404, detail="Flashcard not found")
-@app.get("/")
-def read_root():
-    return {"msg": "Welcome to the Flashcards API"}
+
